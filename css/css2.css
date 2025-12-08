@@ -1,0 +1,96 @@
+.shap{
+color: rgb(248, 203, 0);
+ font-size: 50px;
+  opacity: 0.5 ;
+}
+#elementI i:hover{
+      color: rgb(248, 203, 0);
+}
+.leafDiv{
+    right: 0;
+     animation: move 3s linear infinite;
+}
+.flower{
+        visibility: hidden;
+        animation: scaleUp 3s linear infinite;
+    }
+.plant{
+    animation: rotate 15s linear infinite;
+    }
+
+.swiper-pagination-bullet{
+    background-color: var(--color-green-500) !important;
+    width: calc(var(--spacing) * 3) !important;
+    height:calc(var(--spacing) * 3) !important;
+}
+.swiper-wrapper{
+    padding: 20px !important;
+}
+.swiper-pagination{
+    bottom: -8px !important;
+}
+
+
+
+
+@media (width >= 64rem){
+    .flower{
+        visibility: visible;
+    }
+    .housePlant{
+        width: calc(1/2*100%);
+    }
+    #elementI{
+        padding-top: calc(var(--spacing)*10);
+    }
+    #btnSection{
+         padding-top: calc(var(--spacing)*5);
+    }
+    #contentSection{
+         width: calc(1/2*100%);
+    }
+}
+@media (width >= 48rem){
+ #btnSection{
+         gap: calc(var(--spacing)*4);
+    }
+
+}
+@media (width >= 80rem){
+     #btnSection{
+       padding-top: calc(var(--spacing)*10);
+    }
+    .leafDiv{
+        top: calc(var(--spacing)*5);
+    }
+    .plant{
+         bottom: calc(var(--spacing)*12); 
+    }
+    .swiper-wrapper{
+    padding: calc(var(--spacing)*9) !important;
+}
+.swiper-pagination{
+    bottom: calc(var(--spacing)*1) !important;
+}
+}
+@keyframes move{
+50% {
+transform: translateY(-1rem);
+}
+}
+@keyframes rotate{
+100% {
+transform:rotate(360deg);
+}
+}
+@keyframes scaleUp{
+0% {
+transform:scale(0.8);
+}
+50% {
+transform:scale(1.2);
+}
+100% {
+transform:scale(0.8);
+}
+}
